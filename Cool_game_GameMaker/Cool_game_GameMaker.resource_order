@@ -1,0 +1,25 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objekt","order":2,"path":"folders/Objekt.yy",},
+    {"name":"Rooms","order":3,"path":"folders/Rooms.yy",},
+    {"name":"Spirte","order":4,"path":"folders/Spirte.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"oEnimes","order":4,"path":"objects/oEnimes/oEnimes.yy",},
+    {"name":"oFlag","order":2,"path":"objects/oFlag/oFlag.yy",},
+    {"name":"oSolid","order":1,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"oSpike","order":3,"path":"objects/oSpike/oSpike.yy",},
+    {"name":"oWon","order":5,"path":"objects/oWon/oWon.yy",},
+    {"name":"Room2","order":1,"path":"rooms/Room2/Room2.yy",},
+    {"name":"Room3","order":2,"path":"rooms/Room3/Room3.yy",},
+    {"name":"Room4","order":3,"path":"rooms/Room4/Room4.yy",},
+    {"name":"Room5","order":4,"path":"rooms/Room5/Room5.yy",},
+    {"name":"You_Won","order":5,"path":"rooms/You_Won/You_Won.yy",},
+    {"name":"sBack","order":4,"path":"sprites/sBack/sBack.yy",},
+    {"name":"sEnimes","order":5,"path":"sprites/sEnimes/sEnimes.yy",},
+    {"name":"sPlayer","order":1,"path":"sprites/sPlayer/sPlayer.yy",},
+    {"name":"sSolid","order":3,"path":"sprites/sSolid/sSolid.yy",},
+    {"name":"sSpike","order":2,"path":"sprites/sSpike/sSpike.yy",},
+    {"name":"sWon","order":6,"path":"sprites/sWon/sWon.yy",},
+  ],
+}
